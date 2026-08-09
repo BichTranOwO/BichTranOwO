@@ -1,14 +1,15 @@
 <h1 align="center">
 <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com/?lines=Hi!!+>⩊<;I'm+Vo+Thi+Bich+Tran;Nice+to+meet+you!ฅ^>ﻌ<^ฅ&center=true&size=30">
-  </a>
+ </a>
 </h1>
 
 ## 🌸 About Me <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="45">
 🎓 I'm a **Software Engineering** student at **<a href="https://iuh.edu.vn/">Industrial University of Ho Chi Minh City (IUH)</a>**, Vietnam.  ₍^. .^₎Ⳋ <br>
-💻 I'm currently focusing on becoming a **Web Developer** by building real-world projects and strengthening my programming skills. My long-term goal is to grow into a **Fullstack Developer**. <br>
+💻 I'm currently focusing on becoming a Frontend Developer by building real-world projects and strengthening my web development skills. <br>
+🎯 My long-term goal is to grow into a Fullstack Developer, starting with a strong foundation in Frontend Development and gradually expanding my skills across the web development stack. <br>
 🌱 Besides coding, I enjoy learning UI/UX Design, English, and Japanese, while continuously improving myself every day. <br>
-✨ *"Code with passion, learn with curiosity, and bloom at your own pace."* 🌸 <br>
+✨ "Code with passion, learn with curiosity, and bloom at your own pace." 🌸 <br>
 🌱 Learning something new every day <br>
 </p>
 
@@ -30,7 +31,7 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 
-### ⚙️ Back-end & Database
+### ⚙️Database
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
