@@ -1,4 +1,3 @@
-# 🌸 Hi there! I'm Vo Thi Bich Tran
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -22,7 +21,7 @@
 
 🛠️ I enjoy building real-world projects, solving problems, and continuously improving my programming skills.
 
-🎨 Besides coding, I'm interested in UI/UX Design, English, Japanese, and personal development.
+🎨 Besides coding, I'm interested in English, Japanese, and personal development.
 
 ✨ *"Code with passion, learn with curiosity, and bloom at your own pace."* 🌸
 
