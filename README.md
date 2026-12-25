@@ -79,17 +79,6 @@
 - ⚙️ Backend Development with Java
 - 🗄️ Database Design & SQL
 - 🔧 Git & GitHub Workflow
-
----
-
-## 📂 Featured Projects
-
-🌸 **Meowink OwO** – A web development project built with React and Firebase.
-
-🚗 **Car Garage Management System** – A Java desktop application for managing garage operations and database interactions.
-
-🌷 **FloraCraft V2** – A UI/UX design project focused on flower shopping experiences.
-
 ---
 
 ## 📊 GitHub Stats
